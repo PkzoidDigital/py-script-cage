@@ -1,4 +1,4 @@
-# py-scriptbox
+# py-script-cage
 
 A lightweight runtime filesystem sandbox for Python scripts. **py-scriptbox** intercepts standard file and directory operations via runtime monkey-patching, automatically redirecting all paths into an isolated target folder to prevent unauthorized access to the host filesystem.
 
